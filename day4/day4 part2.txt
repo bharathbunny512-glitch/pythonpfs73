@@ -1,0 +1,104 @@
+Python 3.15.3 (tags/v3.15.3:3c3c05e, Dec  8 2026, 12:38:11) [MSC v.1952 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+name = input()
+xyz
+name
+'xyz'
+name = input("enter name":)
+SyntaxError: invalid syntax
+name = input("enter name :")
+enter name :bharath
+name
+'bharath'
+name = ("enter name :")
+
+name
+'enter name :'
+123456
+123456
+marks = input("enter marks:")
+enter marks:90
+marks
+'90'
+int(marks)
+90
+marks = int(input(enter here:")
+                  
+SyntaxError: unterminated string literal (detected at line 1)
+marks = int =(input(enter here:"))
+                    
+SyntaxError: unterminated string literal (detected at line 1)
+mark=int(input("enter here:"))
+enter here:89
+marks
+'90'
+mark
+89
+type(marks)
+<class 'str'>
+type(mark)
+<class 'int'>
+markss = float(input("enter here:"))
+enter here:67.89
+markss
+67.89
+type(markss)
+<class 'float'>
+type(mark)
+<class 'int'>
+type(marks)
+<class 'str'>
+names= input()
+abcd
+names
+'abcd'
+names = input().split('')
+ab dbd bfg ngygye
+Traceback (most recent call last):
+  File "<pyshell#29>", line 1, in <module>
+    names = input().split('')
+ValueError: empty separator
+>>> prices = input().split('')
+bhf byft hjgtf
+Traceback (most recent call last):
+  File "<pyshell#30>", line 1, in <module>
+    prices = input().split('')
+ValueError: empty separator
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> namesss = input().split('')
+namesss
+Traceback (most recent call last):
+  File "<pyshell#36>", line 1, in <module>
+    namesss = input().split('')
+ValueError: empty separator
+>>> college=input().split()
+12344
+>>> college
+['12344']
+>>> colleges= list(map(int,input().split()))
+123456544
+>>> colleges
+[123456544]
+>>> markz= tuple(map(int,input().split()))
+23 34 5 3
+>>> markz
+(23, 34, 5, 3)
+>>> price=tuple(map(float(input().split())))
+23.3 57.8 78.9
+Traceback (most recent call last):
+  File "<pyshell#44>", line 1, in <module>
+    price=tuple(map(float(input().split())))
+TypeError: float() argument must be a string or a real number, not 'list'
+>>> price=tuple(map(float,input().split()))
+... 23.3 57.8 78.9
+SyntaxError: multiple statements found while compiling a single statement
+>>> pricez=tuple(map(float,input().split()))
+... 23.3 57.8 78.9
+SyntaxError: multiple statements found while compiling a single statement
+>>> pricez=tuple(map(float,input().split()))
+... 23.3 57.8 78.9
+SyntaxError: multiple statements found while compiling a single statement

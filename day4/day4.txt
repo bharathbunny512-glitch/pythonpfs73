@@ -1,0 +1,66 @@
+Python 3.15.3 (tags/v3.15.3:3c3c05e, Dec  8 2026, 12:38:11) [MSC v.1952 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+#membership operator
+#str list tuple set dict
+s='python programming
+SyntaxError: unterminated string literal (detected at line 1)
+s='python programming'
+m in s
+Traceback (most recent call last):
+  File "<pyshell#4>", line 1, in <module>
+    m in s
+NameError: name 'm' is not defined
+"m" in s
+True
+"n" in s
+True
+'y' in s
+True
+"w" not in s
+True
+>>> 't' not in s
+False
+>>> l={1,2,3,4}
+>>> "1" in l
+False
+>>> "5" in l
+False
+>>> '5' not in l
+True
+>>> '5' not in s
+True
+>>> #identity operator
+>>> l=[1,2,3,4,5]
+>>> m=[1,2,3,4,5]
+>>> l==m
+True
+>>> l is m
+False
+>>> id(l)
+1673861972864
+>>> id(m)
+1673893727488
+>>> n=1
+>>> n
+1
+>>> n = 1
+>>> 
+>>> n
+1
+>>> l is n
+False
+>>> n,appened(10)
+Traceback (most recent call last):
+  File "<pyshell#28>", line 1, in <module>
+    n,appened(10)
+NameError: name 'appened' is not defined
+>>> n.appened(10)
+Traceback (most recent call last):
+  File "<pyshell#29>", line 1, in <module>
+    n.appened(10)
+AttributeError: 'int' object has no attribute 'appened'
+>>> n.append(10)
+Traceback (most recent call last):
+  File "<pyshell#30>", line 1, in <module>
+    n.append(10)
+AttributeError: 'int' object has no attribute 'append'
